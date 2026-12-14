@@ -4,7 +4,7 @@
   <img src="https://img.shields.io/badge/Laravel-12.x-FF2D20?style=for-the-badge&logo=laravel&logoColor=white" alt="Laravel" style="margin-right: 8px;" />
   <img src="https://img.shields.io/badge/PHP-8.2+-777BB4?style=for-the-badge&logo=php&logoColor=white" alt="PHP" style="margin-right: 8px;" />
   <img src="https://img.shields.io/badge/Blade-Engine-F05340?style=for-the-badge&logo=laravel&logoColor=white" alt="Blade" style="margin-right: 8px;" />
-  <img src="https://img.shields.io/packagist/l/laravel/framework" alt="License" style="margin-right: 8px;" />
+  <img src="https://img.shields.io/badge/License-MIT-green?style=for-the-badge" alt="License" style="margin-right: 8px;" />
 </div>
 
 ---
